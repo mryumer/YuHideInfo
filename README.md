@@ -32,3 +32,6 @@ gradlew build
 - Fabric API: 0.141.6+1.21.11
 - Fabric Loom: 1.15.5 (`net.fabricmc.fabric-loom-remap`)
 - Gradle: 9.4.0
+
+
+> This project is licensed under the DLB Non-Commercial License 1.0. See the LICENSE file for details.
